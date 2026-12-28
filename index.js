@@ -8,6 +8,8 @@ import {
   GAME5_OPENERS,
   GAME9_SPECTRA
 } from "./question-bank/loader.js";
+import { GAME12_CATEGORIES } from "./question-bank/game12.js";
+import { g12Round, g12Filters, g12Start, g12Act, g12FinishSpin, g12Public } from "./games/spin-and-tell.js";
 import { G6_S2T_PAIRS } from "./question-bank/g6-chars.js";
 import { PRICE_KING_ITEMS, PRICE_KING_CARTS } from "./question-bank/price-king.js";
 import {
@@ -443,7 +445,7 @@ function publicGame10(room,g,viewerId){
 function cleanName(v) {
   return String(v || "玩家").trim().slice(0,20) || "玩家";
 }
-function validGame(v) { return v==="game1" || v==="game2" || v==="game3" || v==="game4" || v==="game5" || v==="game6" || v==="game7" || v==="game8" || v==="game9" || v==="game10" || v==="game11"; }
+function validGame(v) { return v==="game1" || v==="game2" || v==="game3" || v==="game4" || v==="game5" || v==="game6" || v==="game7" || v==="game8" || v==="game9" || v==="game10" || v==="game11" || v==="game12"; }
 // 各遊戲人數上下限（冇寫就用 MIN_PLAYERS／MAX_PLAYERS）
 function maxPlayersFor(game){ return game==="game10" ? G10_MAX_PLAYERS : game==="game11" ? RL_MAX_PLAYERS : MAX_PLAYERS; }
 function minPlayersFor(game){ return game==="game4" ? MIN_PLAYERS_GAME4 : game==="game11" ? RL_MIN_PLAYERS : MIN_PLAYERS; }
@@ -617,7 +619,7 @@ export default {
           ? GAME1_CATEGORIES
           : game === "game2"
             ? GAME2_CATEGORIES
-            : [];
+            : game === "game12" ? GAME12_CATEGORIES : [];
 
       return json(
         { ok: true, categories },
@@ -729,6 +731,7 @@ export default {
                 body.g11TurnSeconds ? body.g11TurnSeconds*1000 : null,
               g11Assist:
                 body.g11Assist === true,
+              g12Rounds: body.g12Rounds,
               roomTtl: ROOM_TTL
             })
           }
@@ -858,6 +861,7 @@ function publicRoom(room, viewerId=null) {
       hintMs: G9_HINT_MS,
       rounds: room.g9Rounds||G9_ROUND_DEFAULT
     } : null,
+    g12Settings: room.game==="game12" ? {rounds:g12Round(room.g12Rounds)} : null,
     g11Settings: room.game==="game11" ? {
       turnMs: room.g11TurnMs||RL_TURN_MS_OPTIONS[0],
       assist: !!room.g11Assist,
@@ -1378,6 +1382,7 @@ results:g.results||null
     return base9;
   }
 
+  if(room.game==="game12") return g12Public(room);
   if(room.game==="game11") return publicGameState11(room, g, viewerId);
 
   if(room.game==="game7") {
@@ -1616,6 +1621,7 @@ export class GameRoom extends DurableObject {
         g10Pace:clampG10Pace(body.g10Pace),
         g11TurnMs:clampG11TurnMs(body.g11TurnMs),
         g11Assist:body.g11Assist===true,
+        g12Rounds:g12Round(body.g12Rounds),
         hostId:null,
         players:[],
         gameState:null,
@@ -1665,6 +1671,7 @@ export class GameRoom extends DurableObject {
   }
 
   normalizeFilters(game, filters){
+    if(game==="game12") return g12Filters(filters);
     if(game==="game3" || game==="game4" || game==="game5" || game==="game6" || game==="game7" || game==="game8" || game==="game9" || game==="game10" || game==="game11") return [];
     const allowed=new Set(game==="game1"?GAME1_CATEGORIES:GAME2_CATEGORIES);
     const selected=[...new Set((Array.isArray(filters)?filters:[]).filter(x=>allowed.has(x)))];
@@ -1691,6 +1698,8 @@ export class GameRoom extends DurableObject {
     player.connected=true;
     player.lastSeen=Date.now();
 
+    // Other games share some phase names; never let their commands mutate a Spin & Tell room.
+    if(this.room.game==="game12" && /^g(?:[1-9]|10|11):/.test(String(msg.type))) return;
     switch(msg.type){
       case "start": return this.onStart(session.playerId);
       case "ready":
@@ -1755,6 +1764,7 @@ export class GameRoom extends DurableObject {
       case "g10:pause": return this.onG10Pause(session.playerId);
       case "g10:next": return this.onG10Next(session.playerId);
       case "g10:end": return this.onG10End(session.playerId);
+      case "g12:spin": case "g12:skip": case "g12:next": case "g12:answer": case "g12:done": case "g12:pass": case "g12:end": case "g12:language": return this.onG12Action(session.playerId,msg);
       case "g11:play": return this.onG11Play(session.playerId,msg.card,msg.targetId,msg.guess);
       case "g11:ready": return this.onG11Ready(session.playerId,msg.ready);
       case "g11:nudge": return this.onG11Nudge(session.playerId,msg.targetId);
@@ -1967,6 +1977,7 @@ if (notReady.length > 0) {
     else if(this.room.game==="game9") await this.startGame9();
     else if(this.room.game==="game10") await this.startGame10();
     else if(this.room.game==="game11") await this.startGame11();
+    else if(this.room.game==="game12") await this.startGame12();
     else await this.startGame2();
   }
 
@@ -2006,7 +2017,27 @@ if (notReady.length > 0) {
     else if(gm==="game9") await this.startGame9();
     else if(gm==="game10") await this.startGame10();
     else if(gm==="game11") await this.startGame11();
+    else if(gm==="game12") await this.startGame12();
     else await this.startGame2();
+  }
+
+  async startGame12(){
+    g12Start(this.room);
+    await this.commitGame12();
+  }
+
+  async commitGame12(){
+    const g=this.room.gameState;
+    await this.save();
+    await this.ctx.storage.setAlarm(g?.phase==="spinning" ? g.endsAt : Date.now()+ROOM_TTL);
+    await this.broadcastRoom();
+  }
+
+  async onG12Action(playerId,msg){
+    if(g12Act(this.room,playerId,msg)) await this.commitGame12();
+    else if(msg.type==="g12:spin" && this.room.game==="game12" && playerId===this.room.hostId && this.room.players.filter(p=>p.connected).length<2){
+      await this.errorPlayer(playerId,"至少需要兩位在線玩家才能轉動轉盤。");
+    }
   }
 
   async onGameLobby(playerId){
@@ -5459,6 +5490,17 @@ async onG1Next(playerId){
     if(!this.room)return;
 
     const g=this.room.gameState;
+
+    if(g?.game==="game12"){
+      if(g.phase==="spinning"){
+        if(g12FinishSpin(this.room)) await this.commitGame12();
+        else await this.ctx.storage.setAlarm(g.endsAt);
+      } else if(this.room.players.every(p=>!p.connected) && Date.now()-this.room.updatedAt>=ROOM_TTL-1000){
+        await this.ctx.storage.deleteAll();
+        this.room=null;
+      } else await this.ctx.storage.setAlarm(Date.now()+ROOM_TTL);
+      return;
+    }
 
     if(g?.phase==="vote" && g.endsAt && Date.now()+50>=g.endsAt){
       await this.lockGame1();

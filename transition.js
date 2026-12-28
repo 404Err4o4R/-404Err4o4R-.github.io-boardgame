@@ -346,7 +346,7 @@
   window.Transition = {
     enabled: () => !reduced(),
     onState(prev, room) {
-      if (!room || !prev || prev.code !== room.code || reduced()) return;
+      if (!room || !prev || prev.code !== room.code || reduced() || room.game === "game12") return;
       const pg = prev.gameState?.phase || "waiting";
       const g = room.gameState?.phase || "waiting";
       if (g === "waiting") return;

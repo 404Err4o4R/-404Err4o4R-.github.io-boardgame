@@ -70,6 +70,10 @@
     notes.forEach((f, i) => tone(f, dur, { ...o, at: (o?.at || 0) + i * gap }));
 
   const SOUNDS = {
+    // Soft mechanical wheel ticks, stopping click, and paper-card flip.
+    g12_spin: () => { for(let i=0;i<15;i++){const at=i*.105+i*i*.007;noise(.035,{at,filter:"highpass",freq:2200,vol:.09});tone(420-i*4,.045,{at,type:"triangle",vol:.065});} },
+    g12_stop: () => { noise(.065,{filter:"bandpass",freq:1250,vol:.14});tone(570,.14,{type:"sine",vol:.12,at:.035}); },
+    g12_flip: () => { noise(.11,{filter:"highpass",freq:1800,vol:.17});noise(.045,{filter:"bandpass",freq:900,vol:.1,at:.08}); },
     /* ---------- 共用 ---------- */
     join: () => chord([523, 784], 0.08, 0.18, { type: "triangle", vol: 0.22 }),
     leave: () => chord([659, 440], 0.08, 0.18, { type: "triangle", vol: 0.18 }),
@@ -209,6 +213,11 @@
   }
 
   const RULES = {
+    game12(pg,g){
+      if(g.phase==="spinning" && (pg.phase!=="spinning"||pg.spinId!==g.spinId))return P("g12_spin");
+      if(g.phase==="answering" && pg.phase==="spinning")return P("g12_stop");
+      if(g.question?.id!==pg.question?.id || g.matchId!==pg.matchId)return P("g12_flip");
+    },
     game1(pg, g) {
       if (g.phase === "vote" && (pg.phase !== "vote" || pg.round !== g.round)) return P("round");
       if (g.phase === "chat" && pg.phase !== "chat") {
@@ -301,6 +310,11 @@
     if (g.phase === "waiting") {
       const a = (prev.players || []).length, b = (room.players || []).length;
       if (b > a) P("join"); else if (b < a) P("leave");
+      return;
+    }
+    // Game 12 is not competitive: no victory jingle or champion reveal.
+    if(room.game==="game12"){
+      if(!ended(g.phase))RULES.game12(pg,g,me);
       return;
     }
     // 開始（包括再來一場）
