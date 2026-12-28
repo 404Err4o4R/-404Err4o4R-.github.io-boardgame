@@ -174,9 +174,19 @@ function renderCategories() {
   $("#g9Section")?.classList.toggle("hidden", S.selectedGame !== "game9");
   $("#g10Section")?.classList.toggle("hidden", S.selectedGame !== "game10");
   $("#g11Section")?.classList.toggle("hidden", S.selectedGame !== "game11");
+  $("#g12Section")?.classList.toggle("hidden", S.selectedGame !== "game12");
   $("#g1Section")?.classList.toggle("hidden", S.selectedGame !== "game1");
   $("#g2Section")?.classList.toggle("hidden", S.selectedGame !== "game2");
 
+  if (S.selectedGame === "game12") {
+    if (catSection) catSection.style.display = "none";
+    roundsSection?.classList.add("hidden");
+    langSection?.classList.remove("hidden");
+    g4Section?.classList.add("hidden");
+    g5Section?.classList.add("hidden");
+    G12UI.setup();
+    return;
+  }
   if (S.selectedGame === "game6" || S.selectedGame === "game7" || S.selectedGame === "game8" || S.selectedGame === "game9" || S.selectedGame === "game10" || S.selectedGame === "game11") {
     if (S.selectedGame === "game9") renderG9Preview();
     if (catSection) catSection.style.display = "none";
@@ -551,8 +561,14 @@ const ROOM_COVERS = {
       <div class="gc-label eyebrow">DRAW · BLUFF · DEDUCE</div>
       <div class="gc-label bottom">Royal Letter 宮廷密函</div>
     </div>
+  `,
+  game12: `
+    <div class="game-cover cover-g12">
+      <div class="g12-cover-en">SPIN &amp; TELL</div>
+      <div class="g12-cover-art" aria-hidden="true"><span class="g12-cover-wheel"></span><span class="g12-cover-pointer"></span><span class="g12-cover-hub">✦</span></div>
+      <div class="g12-cover-title">輪到你了</div>
+    </div>
   `
-
 };
 
 const GAME_ACCENTS = {
@@ -566,7 +582,8 @@ const GAME_ACCENTS = {
   game8: "#22408C",
   game9: "#1F6F94",
   game10: "#B5303A",
-  game11: "#1F5640"
+  game11: "#1F5640",
+  game12: "#79639F"
 };
 
 const GAME_NAMES = {
@@ -580,7 +597,8 @@ const GAME_NAMES = {
   game8: "Battleship 海戰棋",
   game9: "Mind Dial 心中有數",
   game10: "Price King 估價王",
-  game11: "Royal Letter 宮廷密函"
+  game11: "Royal Letter 宮廷密函",
+  game12: "Spin & Tell 輪到你了"
 };
 
 function renderRoomVisual() {
@@ -618,7 +636,8 @@ const COVER_TILE_LABELS = {
   game8: { full: "Battleship 海戰棋", short: "海戰棋", bg: "#F2D965", fg: "#1f2740" },
   game9: { full: "Mind Dial 心中有數", short: "心中有數", bg: "#1f2740", fg: "#F5B82E" },
   game10: { full: "Price King 估價王", short: "估價王", bg: "#1f2740", fg: "#FEFEF2" },
-  game11: { full: "Royal Letter 宮廷密函", short: "宮廷密函", bg: "#EFE4CC", fg: "#7A2335" }
+  game11: { full: "Royal Letter 宮廷密函", short: "宮廷密函", bg: "#EFE4CC", fg: "#7A2335" },
+  game12: { full: "Spin & Tell 輪到你了", short: "輪到你了", bg: "#F8E5A1", fg: "#514168" }
 };
 // 只喺指定地區大廳顯示嘅遊戲（用房號入房唔受限制）
 const REGION_ONLY_GAMES = { game10: ["hk"], game11: ["hk"] };
@@ -1274,10 +1293,11 @@ async function createRoom() {
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
         game: S.selectedGame,
-        filters: { categories: S.filters },
+        filters: { categories: S.selectedGame === "game12" ? G12UI.categories() : S.filters },
+        g12Rounds: S.selectedGame === "game12" ? G12UI.rounds() : null,
         rounds: S.selectedGame === "game3" ? (S.selectedRounds || null) : null,
         writeSeconds: S.selectedGame === "game3" ? (S.selectedWriteSeconds || 60) : null,
-        language: S.selectedGame === "game11" ? "yue" : (S.selectedGame === "game1" || S.selectedGame === "game2" || S.selectedGame === "game3" || S.selectedGame === "game4" || S.selectedGame === "game5" || S.selectedGame === "game6" || S.selectedGame === "game7" || S.selectedGame === "game8" || S.selectedGame === "game9") ? (S.selectedLanguage || "yue") : S.selectedGame === "game10" ? "yue" : null,
+        language: S.selectedGame === "game11" ? "yue" : (S.selectedGame === "game1" || S.selectedGame === "game2" || S.selectedGame === "game3" || S.selectedGame === "game4" || S.selectedGame === "game5" || S.selectedGame === "game6" || S.selectedGame === "game7" || S.selectedGame === "game8" || S.selectedGame === "game9" || S.selectedGame === "game12") ? (S.selectedLanguage || "yue") : S.selectedGame === "game10" ? "yue" : null,
         g11TurnSeconds: S.selectedGame === "game11" ? S.g11TurnSeconds : null,
         g11Assist: S.selectedGame === "game11" ? !!S.g11Assist : null,
         g1VoteSeconds: S.selectedGame === "game1" ? S.g1VoteSeconds : null,
@@ -1444,6 +1464,7 @@ async function connectRoom(code, mode, saved = null) {
   // 否則舊 socket 嘅 close 事件可能會同新連線嘅重連邏輯撞埋一齊。
   teardown();
 
+  G12UI.reset();
   S.room = { code };
   S.chat = [];
   S.role = null;
@@ -1825,6 +1846,10 @@ function renderRoom() {
         ? g9LobbyHtml(room)
         : room.game === "game10" && room.g10Settings
         ? g10LobbyHtml(room)
+        : room.game === "game12" && room.g12Settings
+        ? `<p class="notice" style="margin:10px 0 0">
+            ${room.g12Settings.rounds ? room.g12Settings.rounds + " 題" : "無限回合"} · 不限時 · ${room.language === "zh" ? "繁體中文" : "廣東話"}
+          </p>`
         : room.game === "game11" && room.g11Settings
         ? `<p class="notice" style="margin:10px 0 0">
             每次出牌 ${Math.round(room.g11Settings.turnMs / 1000)} 秒 ·
@@ -2042,6 +2067,7 @@ $("#leaveBtn")?.addEventListener(
 }
 
 function renderScoreboard(room) {
+  if (room.game === "game12") { G12UI.players(room); return; }
   const roomPanel = $("#roomPanel");
   if (!roomPanel) return;
 
@@ -2301,6 +2327,8 @@ function renderGame() {
     renderGame10(game);
   } else if (S.room.game === "game11") {
     renderGame11(game);
+  } else if (S.room.game === "game12") {
+    G12UI.render(game);
   } else {
     renderGame2(game);
   }

@@ -71,3 +71,12 @@ npx wrangler deploy
 - body：Nunito
 
 視覺採用大型標題、圓角卡片、貼紙式標籤、遊戲化 CTA 和大留白的版型。
+
+## Game 12 · Spin & Tell 輪到你了
+
+- 2–6 人，題目先揭曉，再由房主轉盤抽人；每位在線玩家被抽中一次後才重置。
+- 題庫：`question-bank/game12.js`（640 個雙語題目 ID；8 類各 80，認真／搞怪各半）。房間語言可切換，題目不變；大膽私密預設不選。
+- 10／20／30 題或無限回合、不設回答限時；跳過問題不扣回合；口頭或文字分享均可。
+- 前端：`spin-and-tell-ui.js`；伺服器狀態：`games/spin-and-tell.js`；音效使用原有 SFX 系統。
+- Node.js 24 測試：`node --test tests/spin-and-tell*.test.mjs`。測試包含模擬 Durable Object 及 WebSocket，不會連線至正式房間。
+- 正式合併前，建議使用 `npx wrangler deploy --dry-run`，以本機測試 Worker／前端並使用兩個獨立瀏覽器視窗確認同步。

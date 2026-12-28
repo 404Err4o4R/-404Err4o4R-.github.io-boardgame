@@ -1,0 +1,27 @@
+name: Spin & Tell validation
+on:
+  pull_request:
+    paths:
+      - 'games/spin-and-tell.js'
+      - 'question-bank/game12.js'
+      - 'spin-and-tell-ui.js'
+      - 'tests/spin-and-tell*.test.mjs'
+      - '.github/workflows/spin-and-tell-ci.yml'
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm install --no-audit --no-fund
+      - name: Syntax validation
+        run: |
+          for f in app.js index.js sounds.js transition.js spin-and-tell-ui.js games/spin-and-tell.js question-bank/game12.js; do
+            node --check "$f"
+          done
+      - run: node --test tests/spin-and-tell*.test.mjs
+      - run: npx wrangler deploy --dry-run

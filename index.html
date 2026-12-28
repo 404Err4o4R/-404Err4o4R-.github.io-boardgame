@@ -15,7 +15,7 @@
     rel="stylesheet"
   >
 
-  <link rel="stylesheet" href="./style.css?v=46">
+  <link rel="stylesheet" href="./style.css?v=47">
 </head>
 
 <body>
@@ -171,6 +171,7 @@
               <option value="game11">
                 Royal Letter 宮廷密函
               </option>
+              <option value="game12">Spin &amp; Tell 輪到你了</option>
 
             </select>
 
@@ -632,6 +633,8 @@
 
           </div>
 
+
+          <div id="g12Section" class="hidden"></div>
 
           <label>
             你的暱稱
@@ -1189,6 +1192,13 @@
 
       </article>
 
+      <article class="game-card spin-card">
+        <div class="g12-card-art" aria-hidden="true">✦</div>
+        <h3>Spin &amp; Tell<br><span class="h3-sub">輪到你了</span></h3>
+        <p>先抽問題，再轉動轉盤選出回答者。輪流分享自己的故事和想法，認真或搞怪都可以。</p>
+        <div class="tag-row"><span>PARTY</span><span>2–6</span></div>
+        <button class="btn btn-dark" data-start="game12">PLAY THIS GAME</button>
+      </article>
     </div>
 
   </section>
@@ -1327,11 +1337,12 @@
 -->
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script src="./config.js"></script>
-<script src="./sounds.js?v=5" defer></script>
-<script src="./transition.js?v=4" defer></script>
+<script src="./sounds.js?v=6" defer></script>
+<script src="./transition.js?v=5" defer></script>
 <script src="./bgm.js?v=1" defer></script>
 <script src="./chat.js?v=7" defer></script>
-<script src="./app.js?v=67" defer></script>
+<script src="./spin-and-tell-ui.js?v=1" defer></script>
+<script src="./app.js?v=68" defer></script>
 <script src="./rl-ui.js?v=3" defer></script>
 
 </body>
