@@ -2323,20 +2323,17 @@ body.rl-set-open{overflow:hidden}
 }
 
 /* Spin & Tell — scoped to game12; approved lavender / cream mockup. */
-.cover-tile[data-game="game12"]{border:1px solid #C5AFE8;box-shadow:0 5px 0 #BDA8DD80}
-.cover-tile[data-game="game12"].selected{box-shadow:0 0 0 4px var(--pure),0 0 0 7px #79639F}
-.cover-tile[data-game="game12"] .ct-name{display:none}
-.cover-g12{background:#DCD0F3;display:grid;grid-template-rows:20% 60% 20%;justify-items:center;align-items:center;overflow:hidden}
-.cover-g12 .g12-cover-en{font:700 clamp(10px,1.35vw,18px)/1.1 "Fredoka",sans-serif;color:#594873;border-radius:999px;background:#FFFDF4;padding:5px 11px;margin-top:8%;white-space:nowrap}
-.g12-cover-art{position:relative;width:58%;max-height:95%;aspect-ratio:1;display:grid;place-items:center;align-self:center}
-.g12-cover-wheel{width:100%;height:100%;aspect-ratio:1;border:5px solid #FFFDF4;border-radius:50%;background:conic-gradient(from -45deg,#C3ABE9 0deg 89deg,#FFFDF4 89deg 90deg,#FAE9B0 90deg 179deg,#FFFDF4 179deg 180deg,#E4D5F7 180deg 269deg,#FFFDF4 269deg 270deg,#EEDD9C 270deg 359deg,#FFFDF4 359deg);box-shadow:0 4px 0 #BDA8DD}
-.g12-cover-hub{position:absolute;background:#FFFDF4;border-radius:50%;width:22%;height:22%;display:grid;place-items:center;color:#79639F;font-size:clamp(10px,2vw,22px);line-height:1}
-.g12-cover-pointer{position:absolute;top:-5%;left:42%;width:16%;height:16%;background:#F8E5A1;clip-path:polygon(0 0,100% 0,50% 100%)}
-.g12-cover-title{color:#514168;font-size:clamp(15px,2.55vw,32px);font-weight:900;line-height:1.1;white-space:nowrap;align-self:start}
-.room-visual:has(.cover-g12){background:#DCD0F3}
+.cover-g12{background:#C5AFE8;overflow:hidden}
+.cover-g12 .gc-icon{top:50%;width:72%}
+.cover-g12 .gc-icon svg{width:100%;height:auto;display:block}
+.cover-g12 .gc-label{opacity:1}
+.cover-g12 .gc-label.eyebrow{top:6%;background:#1f2740;color:#F8E5A1}
+.cover-g12 .gc-label.bottom{bottom:6%;background:#FEFEF2;color:#1f2740}
+.room-visual:has(.cover-g12){background:#C5AFE8}
+.room-visual .cover-g12 .gc-icon{width:min(72%,340px)}
 .spin-card{background:#DCD0F3;color:#514168}
 .spin-card .tag-row span{background:#F8E5A1;color:#514168}
-.g12-card-art{width:65px;height:65px;display:grid;place-items:center;border:5px solid #FFFDF4;border-radius:50%;background:conic-gradient(#C5AFE8 0 25%,#F8E5A1 25% 50%,#E5D8F8 50% 75%,#F8E5A1 75%);color:#79639F;font-size:26px}
+.spin-card .game-icon svg{display:block}
 #g12Section .g12-chip{background:#FFFDF4;color:#514168;border:1px solid #D4C3EC;border-radius:14px;box-shadow:none}
 #g12Section .g12-chip.active{background:#DCD0F3;color:#514168;border-color:#C5AFE8}
 #g12Section .g12-chip[data-round].active{background:#F8E5A1;border-color:#DEC879}
@@ -2419,7 +2416,6 @@ body.rl-set-open{overflow:hidden}
  .g12-person{width:100%}.g12-person small{font-size:10px}.g12-fair{margin:8px 0;padding:8px;font-size:11px}
 }
 @media(max-width:540px){
- .cover-g12 .g12-cover-en{font-size:10px;padding:3px 6px}.g12-cover-title{font-size:15px}
  #gameShell[data-game="game12"].is-playing #gamePanel{padding:17px;border-radius:26px}
  .g12-head{margin-bottom:15px}.g12-head h1{font-size:28px}.g12-question{padding:16px;border-radius:19px}
  .g12-question h2{font-size:21px}.g12-play-area{grid-template-columns:1fr;gap:16px;padding:21px 0 18px}

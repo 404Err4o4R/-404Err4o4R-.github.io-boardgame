@@ -564,9 +564,20 @@ const ROOM_COVERS = {
   `,
   game12: `
     <div class="game-cover cover-g12">
-      <div class="g12-cover-en">SPIN &amp; TELL</div>
-      <div class="g12-cover-art" aria-hidden="true"><span class="g12-cover-wheel"></span><span class="g12-cover-pointer"></span><span class="g12-cover-hub">✦</span></div>
-      <div class="g12-cover-title">輪到你了</div>
+      <div class="gc-icon">
+        <svg viewBox="0 0 260 220" aria-hidden="true">
+          <g stroke="#1f2740" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+            <circle cx="130" cy="116" r="78" fill="#F8E5A1"/>
+            <path d="M130 116L130 38A78 78 0 0 1 197.55 77Z M130 116L197.55 155A78 78 0 0 1 130 194Z M130 116L62.45 155A78 78 0 0 1 62.45 77Z" fill="#79639F" stroke="none"/>
+            <path d="M130 38V194M62.45 77L197.55 155M197.55 77L62.45 155" fill="none"/>
+            <circle cx="130" cy="116" r="78" fill="none" stroke-width="6"/>
+            <circle cx="130" cy="116" r="14" fill="#FEFEF2"/>
+            <path d="M115 8H145L130 31Z" fill="#F8E5A1"/>
+          </g>
+        </svg>
+      </div>
+      <div class="gc-label eyebrow">SPIN · SHARE · TELL</div>
+      <div class="gc-label bottom">Spin &amp; Tell 輪到你了</div>
     </div>
   `
 };

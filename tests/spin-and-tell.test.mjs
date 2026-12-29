@@ -7,10 +7,10 @@ const fixture=(n=4,rounds=20)=>({game:"game12",hostId:"p0",players:Array.from({l
 const msg=(room,type,fields={})=>({type:"g12:"+type,seq:room.gameState.seq,matchId:room.gameState.matchId,...fields});
 const act=(room,id,type,fields={},now=1000)=>g12Act(room,id,msg(room,type,fields),now,()=>0);
 const spin=(room)=>{assert(act(room,room.hostId,"spin"));assert(!g12FinishSpin(room,4199));assert(g12FinishSpin(room,4200));return room.gameState.selectedId};
-test("640 unique bilingual questions, 80 per category, serious/playful balanced",()=>{
-  assert.equal(bank.length,640);assert.equal(new Set(bank.map(q=>q.id)).size,640);
-  for(const lang of ["zh","yue"])assert.equal(new Set(bank.map(q=>q.text[lang])).size,640);
-  for(const c of cats)for(const tone of ["serious","playful"])assert.equal(bank.filter(q=>q.category===c&&q.tone===tone).length,40);
+test("720 unique bilingual questions, 90 per category, serious/playful balanced",()=>{
+  assert.equal(bank.length,720);assert.equal(new Set(bank.map(q=>q.id)).size,720);
+  for(const lang of ["zh","yue"])assert.equal(new Set(bank.map(q=>q.text[lang])).size,720);
+  for(const c of cats)for(const tone of ["serious","playful"])assert.equal(bank.filter(q=>q.category===c&&q.tone===tone).length,45);
   assert(!g12Filters([]).includes("大膽私密"));assert.deepEqual(g12Filters(["大膽私密","BAD"]),["大膽私密"]);
   assert.equal(g12Round(0),0);assert.equal(g12Round(10),10);assert.equal(g12Round(999),20);
 });

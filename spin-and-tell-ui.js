@@ -8,7 +8,7 @@
   function setup(){
     const root=$g("#g12Section");
     if(!root)return;
-    root.innerHTML=`<div class="label-row"><span>題庫分類</span><span class="label-hint">640 題 · 每類 80 題</span></div>
+    root.innerHTML=`<div class="label-row"><span>題庫分類</span><span class="label-hint">720 題 · 每類 90 題</span></div>
       <div class="filter-box g12-cats">${cats.map((c,i)=>`<button type="button" class="filter-chip g12-chip ${selected.has(c)?"active":""}" data-cat="${i}" aria-pressed="${selected.has(c)}">${c}</button>`).join("")}</div>
       <p class="notice g12-hint">大膽私密題預設不選取，按需要開啟。</p>
       <div class="label-row"><span>回合數</span></div>

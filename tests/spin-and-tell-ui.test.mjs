@@ -28,7 +28,7 @@ test("UI host, guest, answer escape, settings and phase rendering",()=>{
   const S={room,playerId:"a"},sent=[];
   const ctx=vm.createContext({window:{},document:{querySelector:s=>elements[s],activeElement:null},S,esc:v=>String(v).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])),lz:(y,z)=>z,send:m=>sent.push(m),askConfirm:async()=>true,Date,console});
   vm.runInContext(code,ctx);const ui=ctx.window.G12UI;
-  ui.setup();assert(elements["#g12Section"].innerHTML.includes("640 題"));
+  ui.setup();assert(elements["#g12Section"].innerHTML.includes("720 題"));
   assert.equal(ui.categories().length,7);assert.equal(ui.rounds(),20);
   const g={phase:"question",matchId:"M",seq:1,round:1,totalRounds:20,question:{id:"q",category:"個人經歷",text:"<question>"},wheelIds:["a","b"],served:[],selectedId:null};
   const panel=elements["#gamePanel"];room.gameState=g;
