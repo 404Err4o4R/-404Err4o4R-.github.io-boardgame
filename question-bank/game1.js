@@ -28052,6 +28052,1618 @@ export const GAME1_QUESTIONS = [
         ]
       }
     }
+  },
+  {
+    "id": 1134,
+    "category": "個人愛好題",
+    "type": "binary",
+    "question": "鍾意睇日出定日落？",
+    "options": [
+      "日出",
+      "日落"
+    ],
+    "text": {
+      "yue": {
+        "question": "鍾意睇日出定日落？",
+        "options": [
+          "日出",
+          "日落"
+        ]
+      },
+      "zh": {
+        "question": "你喜歡看日出還是日落？",
+        "options": [
+          "日出",
+          "日落"
+        ]
+      }
+    }
+  },
+  {
+    "id": 1135,
+    "category": "個人愛好題",
+    "type": "binary",
+    "question": "邊種自然聲音你覺得更舒服？",
+    "options": [
+      "海浪聲",
+      "雨聲"
+    ],
+    "text": {
+      "yue": {
+        "question": "邊種自然聲音你覺得更舒服？",
+        "options": [
+          "海浪聲",
+          "雨聲"
+        ]
+      },
+      "zh": {
+        "question": "哪種自然聲音讓你更放鬆？",
+        "options": [
+          "海浪聲",
+          "雨聲"
+        ]
+      }
+    }
+  },
+  {
+    "id": 1136,
+    "category": "個人愛好題",
+    "type": "binary",
+    "question": "鍾意聞邊種味？",
+    "options": [
+      "新書嘅紙味",
+      "舊書嘅紙味"
+    ],
+    "text": {
+      "yue": {
+        "question": "鍾意聞邊種味？",
+        "options": [
+          "新書嘅紙味",
+          "舊書嘅紙味"
+        ]
+      },
+      "zh": {
+        "question": "你喜歡哪種書本氣味？",
+        "options": [
+          "新書的紙香",
+          "舊書的紙香"
+        ]
+      }
+    }
+  },
+  {
+    "id": 1137,
+    "category": "個人愛好題",
+    "type": "binary",
+    "question": "房間地下你揀？",
+    "options": [
+      "木地板",
+      "地毯"
+    ],
+    "text": {
+      "yue": {
+        "question": "房間地下你揀？",
+        "options": [
+          "木地板",
+          "地毯"
+        ]
+      },
+      "zh": {
+        "question": "房間地面你選？",
+        "options": [
+          "木地板",
+          "地毯"
+        ]
+      }
+    }
+  },
+  {
+    "id": 1138,
+    "category": "個人愛好題",
+    "type": "binary",
+    "question": "夜晚出去睇景，你揀？",
+    "options": [
+      "繁華城市夜景",
+      "滿天星空"
+    ],
+    "text": {
+      "yue": {
+        "question": "夜晚出去睇景，你揀？",
+        "options": [
+          "繁華城市夜景",
+          "滿天星空"
+        ]
+      },
+      "zh": {
+        "question": "夜晚出門欣賞風景，你選？",
+        "options": [
+          "繁華城市夜景",
+          "滿天星空"
+        ]
+      }
+    }
+  },
+  {
+    "id": 1139,
+    "category": "個人愛好題",
+    "type": "binary",
+    "question": "一張相你會揀？",
+    "options": [
+      "彩色",
+      "黑白"
+    ],
+    "text": {
+      "yue": {
+        "question": "一張相你會揀？",
+        "options": [
+          "彩色",
+          "黑白"
+        ]
+      },
+      "zh": {
+        "question": "一張照片你會選？",
+        "options": [
+          "彩色",
+          "黑白"
+        ]
+      }
+    }
+  },
+  {
+    "id": 1140,
+    "category": "個人愛好題",
+    "type": "binary",
+    "question": "畫畫嘅質感你鍾意？",
+    "options": [
+      "水彩暈染",
+      "油畫筆觸"
+    ],
+    "text": {
+      "yue": {
+        "question": "畫畫嘅質感你鍾意？",
+        "options": [
+          "水彩暈染",
+          "油畫筆觸"
+        ]
+      },
+      "zh": {
+        "question": "你喜歡哪種繪畫質感？",
+        "options": [
+          "水彩暈染",
+          "油畫筆觸"
+        ]
+      }
+    }
+  },
+  {
+    "id": 1141,
+    "category": "個人愛好題",
+    "type": "binary",
+    "question": "一束花你想要？",
+    "options": [
+      "同一款花",
+      "幾款唔同嘅花"
+    ],
+    "text": {
+      "yue": {
+        "question": "一束花你想要？",
+        "options": [
+          "同一款花",
+          "幾款唔同嘅花"
+        ]
+      },
+      "zh": {
+        "question": "一束花你想要？",
+        "options": [
+          "單一花種",
+          "多種花混搭"
+        ]
+      }
+    }
+  },
+  {
+    "id": 1142,
+    "category": "個人愛好題",
+    "type": "binary",
+    "question": "月亮你覺得邊款靚啲？",
+    "options": [
+      "彎月",
+      "滿月"
+    ],
+    "text": {
+      "yue": {
+        "question": "月亮你覺得邊款靚啲？",
+        "options": [
+          "彎月",
+          "滿月"
+        ]
+      },
+      "zh": {
+        "question": "你覺得哪種月亮更美？",
+        "options": [
+          "彎月",
+          "滿月"
+        ]
+      }
+    }
+  },
+  {
+    "id": 1143,
+    "category": "個人愛好題",
+    "type": "binary",
+    "question": "屋企窗簾你揀？",
+    "options": [
+      "透光薄紗",
+      "厚身遮光布"
+    ],
+    "text": {
+      "yue": {
+        "question": "屋企窗簾你揀？",
+        "options": [
+          "透光薄紗",
+          "厚身遮光布"
+        ]
+      },
+      "zh": {
+        "question": "家中窗簾你選？",
+        "options": [
+          "透光薄紗",
+          "厚實遮光布"
+        ]
+      }
+    }
+  },
+  {
+    "id": 1144,
+    "category": "個人愛好題",
+    "type": "binary",
+    "question": "杯碟嘅花紋你揀？",
+    "options": [
+      "淨色",
+      "手繪花紋"
+    ],
+    "text": {
+      "yue": {
+        "question": "杯碟嘅花紋你揀？",
+        "options": [
+          "淨色",
+          "手繪花紋"
+        ]
+      },
+      "zh": {
+        "question": "你會選哪種杯盤？",
+        "options": [
+          "素色",
+          "手繪花紋"
+        ]
+      }
+    }
+  },
+  {
+    "id": 1145,
+    "category": "個人愛好題",
+    "type": "binary",
+    "question": "邊種香味更吸引你？",
+    "options": [
+      "花香",
+      "木香"
+    ],
+    "text": {
+      "yue": {
+        "question": "邊種香味更吸引你？",
+        "options": [
+          "花香",
+          "木香"
+        ]
+      },
+      "zh": {
+        "question": "哪種香味更吸引你？",
+        "options": [
+          "花香",
+          "木質香"
+        ]
+      }
+    }
+  },
+  {
+    "id": 1146,
+    "category": "個人愛好題",
+    "type": "binary",
+    "question": "手機鎖定畫面你想放？",
+    "options": [
+      "得意小插畫",
+      "一張真實風景相"
+    ],
+    "text": {
+      "yue": {
+        "question": "手機鎖定畫面你想放？",
+        "options": [
+          "得意小插畫",
+          "一張真實風景相"
+        ]
+      },
+      "zh": {
+        "question": "手機鎖定畫面你想放？",
+        "options": [
+          "可愛小插畫",
+          "真實風景照"
+        ]
+      }
+    }
+  },
+  {
+    "id": 1147,
+    "category": "個人愛好題",
+    "type": "binary",
+    "question": "你覺得邊種星空更靚？",
+    "options": [
+      "銀河",
+      "流星雨"
+    ],
+    "text": {
+      "yue": {
+        "question": "你覺得邊種星空更靚？",
+        "options": [
+          "銀河",
+          "流星雨"
+        ]
+      },
+      "zh": {
+        "question": "你覺得哪種星空更美？",
+        "options": [
+          "銀河",
+          "流星雨"
+        ]
+      }
+    }
+  },
+  {
+    "id": 1148,
+    "category": "個人愛好題",
+    "type": "binary",
+    "question": "睇水景你偏向？",
+    "options": [
+      "平靜嘅湖",
+      "流動嘅瀑布"
+    ],
+    "text": {
+      "yue": {
+        "question": "睇水景你偏向？",
+        "options": [
+          "平靜嘅湖",
+          "流動嘅瀑布"
+        ]
+      },
+      "zh": {
+        "question": "欣賞水景時你偏好？",
+        "options": [
+          "平靜的湖泊",
+          "流動的瀑布"
+        ]
+      }
+    }
+  },
+  {
+    "id": 1149,
+    "category": "個人愛好題",
+    "type": "binary",
+    "question": "一間小屋你希望喺？",
+    "options": [
+      "森林入面",
+      "海邊"
+    ],
+    "text": {
+      "yue": {
+        "question": "一間小屋你希望喺？",
+        "options": [
+          "森林入面",
+          "海邊"
+        ]
+      },
+      "zh": {
+        "question": "你希望小屋位於？",
+        "options": [
+          "森林裡",
+          "海邊"
+        ]
+      }
+    }
+  },
+  {
+    "id": 1150,
+    "category": "個人愛好題",
+    "type": "binary",
+    "question": "衣料你鍾意摸邊種？",
+    "options": [
+      "棉麻",
+      "絲絨"
+    ],
+    "text": {
+      "yue": {
+        "question": "衣料你鍾意摸邊種？",
+        "options": [
+          "棉麻",
+          "絲絨"
+        ]
+      },
+      "zh": {
+        "question": "你喜歡哪種布料觸感？",
+        "options": [
+          "棉麻",
+          "絲絨"
+        ]
+      }
+    }
+  },
+  {
+    "id": 1151,
+    "category": "個人愛好題",
+    "type": "binary",
+    "question": "行過花園你鍾意睇？",
+    "options": [
+      "整齊修剪嘅花圃",
+      "自由生長嘅野花"
+    ],
+    "text": {
+      "yue": {
+        "question": "行過花園你鍾意睇？",
+        "options": [
+          "整齊修剪嘅花圃",
+          "自由生長嘅野花"
+        ]
+      },
+      "zh": {
+        "question": "逛花園時你喜歡看？",
+        "options": [
+          "整齊修剪的花圃",
+          "自由生長的野花"
+        ]
+      }
+    }
+  },
+  {
+    "id": 1152,
+    "category": "情境題",
+    "type": "binary",
+    "question": "去到陌生地方，兩條路睇落一樣，你行？",
+    "options": [
+      "左邊",
+      "右邊"
+    ],
+    "text": {
+      "yue": {
+        "question": "去到陌生地方，兩條路睇落一樣，你行？",
+        "options": [
+          "左邊",
+          "右邊"
+        ]
+      },
+      "zh": {
+        "question": "到了陌生地方，兩條路看起來一樣，你走？",
+        "options": [
+          "左邊",
+          "右邊"
+        ]
+      }
+    }
+  },
+  {
+    "id": 1153,
+    "category": "情境題",
+    "type": "binary",
+    "question": "一架空晒嘅巴士，你坐？",
+    "options": [
+      "前面",
+      "後面"
+    ],
+    "text": {
+      "yue": {
+        "question": "一架空晒嘅巴士，你坐？",
+        "options": [
+          "前面",
+          "後面"
+        ]
+      },
+      "zh": {
+        "question": "一輛空蕩蕩的公車，你坐？",
+        "options": [
+          "前面",
+          "後面"
+        ]
+      }
+    }
+  },
+  {
+    "id": 1154,
+    "category": "情境題",
+    "type": "binary",
+    "question": "坐飛機有得揀位，你揀？",
+    "options": [
+      "窗口位",
+      "走廊位"
+    ],
+    "text": {
+      "yue": {
+        "question": "坐飛機有得揀位，你揀？",
+        "options": [
+          "窗口位",
+          "走廊位"
+        ]
+      },
+      "zh": {
+        "question": "搭飛機能選座位，你選？",
+        "options": [
+          "靠窗座位",
+          "靠走道座位"
+        ]
+      }
+    }
+  },
+  {
+    "id": 1155,
+    "category": "情境題",
+    "type": "binary",
+    "question": "入戲院揀位，你偏向？",
+    "options": [
+      "中間",
+      "近走廊"
+    ],
+    "text": {
+      "yue": {
+        "question": "入戲院揀位，你偏向？",
+        "options": [
+          "中間",
+          "近走廊"
+        ]
+      },
+      "zh": {
+        "question": "進電影院選座時，你偏好？",
+        "options": [
+          "中間",
+          "靠走道"
+        ]
+      }
+    }
+  },
+  {
+    "id": 1156,
+    "category": "情境題",
+    "type": "binary",
+    "question": "酒店房有兩張一樣嘅床，你揀？",
+    "options": [
+      "近窗嗰張",
+      "近門嗰張"
+    ],
+    "text": {
+      "yue": {
+        "question": "酒店房有兩張一樣嘅床，你揀？",
+        "options": [
+          "近窗嗰張",
+          "近門嗰張"
+        ]
+      },
+      "zh": {
+        "question": "飯店房間有兩張一樣的床，你選？",
+        "options": [
+          "靠窗那張",
+          "靠門那張"
+        ]
+      }
+    }
+  },
+  {
+    "id": 1157,
+    "category": "情境題",
+    "type": "binary",
+    "question": "拆包好嘅禮物，你會？",
+    "options": [
+      "慢慢拆開包裝紙",
+      "直接撕開"
+    ],
+    "text": {
+      "yue": {
+        "question": "拆包好嘅禮物，你會？",
+        "options": [
+          "慢慢拆開包裝紙",
+          "直接撕開"
+        ]
+      },
+      "zh": {
+        "question": "拆包好的禮物，你會？",
+        "options": [
+          "慢慢拆開包裝紙",
+          "直接撕開"
+        ]
+      }
+    }
+  },
+  {
+    "id": 1158,
+    "category": "情境題",
+    "type": "binary",
+    "question": "憑直覺揀一個數字。",
+    "options": [
+      "3",
+      "7"
+    ],
+    "text": {
+      "yue": {
+        "question": "憑直覺揀一個數字。",
+        "options": [
+          "3",
+          "7"
+        ]
+      },
+      "zh": {
+        "question": "憑直覺選一個數字。",
+        "options": [
+          "3",
+          "7"
+        ]
+      }
+    }
+  },
+  {
+    "id": 1159,
+    "category": "情境題",
+    "type": "binary",
+    "question": "撞到枱角，你第一個反應係？",
+    "options": [
+      "鬧張枱",
+      "捽吓撞親嘅地方"
+    ],
+    "text": {
+      "yue": {
+        "question": "撞到枱角，你第一個反應係？",
+        "options": [
+          "鬧張枱",
+          "捽吓撞親嘅地方"
+        ]
+      },
+      "zh": {
+        "question": "撞到桌角，第一個反應是？",
+        "options": [
+          "罵桌子",
+          "揉一揉撞到的地方"
+        ]
+      }
+    }
+  },
+  {
+    "id": 1160,
+    "category": "情境題",
+    "type": "binary",
+    "question": "見到靚景，你第一個反應係？",
+    "options": [
+      "攞手機影相",
+      "先用眼睇清楚"
+    ],
+    "text": {
+      "yue": {
+        "question": "見到靚景，你第一個反應係？",
+        "options": [
+          "攞手機影相",
+          "先用眼睇清楚"
+        ]
+      },
+      "zh": {
+        "question": "看見美景，第一個反應是？",
+        "options": [
+          "拿手機拍照",
+          "先用眼睛欣賞"
+        ]
+      }
+    }
+  },
+  {
+    "id": 1161,
+    "category": "情境題",
+    "type": "binary",
+    "question": "落地嘅物件就嚟碌走，你會？",
+    "options": [
+      "蹲低用手執",
+      "用腳擋停佢"
+    ],
+    "text": {
+      "yue": {
+        "question": "落地嘅物件就嚟碌走，你會？",
+        "options": [
+          "蹲低用手執",
+          "用腳擋停佢"
+        ]
+      },
+      "zh": {
+        "question": "掉在地上的東西快滾走了，你會？",
+        "options": [
+          "蹲下用手撿",
+          "用腳擋住它"
+        ]
+      }
+    }
+  },
+  {
+    "id": 1162,
+    "category": "情境題",
+    "type": "binary",
+    "question": "聽到熟悉嘅歌播緊，你會不自覺？",
+    "options": [
+      "細細聲跟住唱",
+      "跟住節奏點頭"
+    ],
+    "text": {
+      "yue": {
+        "question": "聽到熟悉嘅歌播緊，你會不自覺？",
+        "options": [
+          "細細聲跟住唱",
+          "跟住節奏點頭"
+        ]
+      },
+      "zh": {
+        "question": "聽到熟悉的歌，你會不自覺？",
+        "options": [
+          "小聲跟著唱",
+          "跟著節奏點頭"
+        ]
+      }
+    }
+  },
+  {
+    "id": 1163,
+    "category": "情境題",
+    "type": "binary",
+    "question": "兩個一樣嘅盒，憑直覺你會揀？",
+    "options": [
+      "有圓形記號嗰個",
+      "有三角形記號嗰個"
+    ],
+    "text": {
+      "yue": {
+        "question": "兩個一樣嘅盒，憑直覺你會揀？",
+        "options": [
+          "有圓形記號嗰個",
+          "有三角形記號嗰個"
+        ]
+      },
+      "zh": {
+        "question": "兩個一樣的盒子，憑直覺你選？",
+        "options": [
+          "有圓形記號的",
+          "有三角形記號的"
+        ]
+      }
+    }
+  },
+  {
+    "id": 1164,
+    "category": "情境題",
+    "type": "binary",
+    "question": "一枚硬幣拋起，估邊面向上？",
+    "options": [
+      "公仔面",
+      "字面"
+    ],
+    "text": {
+      "yue": {
+        "question": "一枚硬幣拋起，估邊面向上？",
+        "options": [
+          "公仔面",
+          "字面"
+        ]
+      },
+      "zh": {
+        "question": "拋起一枚硬幣，你猜哪面朝上？",
+        "options": [
+          "正面",
+          "反面"
+        ]
+      }
+    }
+  },
+  {
+    "id": 1165,
+    "category": "情境題",
+    "type": "binary",
+    "question": "手上攞住一枝筆，等人嗰陣你會？",
+    "options": [
+      "轉筆",
+      "撳筆"
+    ],
+    "text": {
+      "yue": {
+        "question": "手上攞住一枝筆，等人嗰陣你會？",
+        "options": [
+          "轉筆",
+          "撳筆"
+        ]
+      },
+      "zh": {
+        "question": "手上拿著一支筆等人時，你會？",
+        "options": [
+          "轉筆",
+          "按筆"
+        ]
+      }
+    }
+  },
+  {
+    "id": 1166,
+    "category": "情境題",
+    "type": "binary",
+    "question": "見到一大片完整嘅泡泡紙，你想？",
+    "options": [
+      "逐粒㩒爆",
+      "扭埋一次過㩒爆"
+    ],
+    "text": {
+      "yue": {
+        "question": "見到一大片完整嘅泡泡紙，你想？",
+        "options": [
+          "逐粒㩒爆",
+          "扭埋一次過㩒爆"
+        ]
+      },
+      "zh": {
+        "question": "看到一大片完整的氣泡紙，你想？",
+        "options": [
+          "一顆一顆捏破",
+          "扭在一起一次捏破"
+        ]
+      }
+    }
+  },
+  {
+    "id": 1167,
+    "category": "情境題",
+    "type": "binary",
+    "question": "面前兩個一樣嘅按鈕，只可以撳一個，你揀？",
+    "options": [
+      "紅色",
+      "藍色"
+    ],
+    "text": {
+      "yue": {
+        "question": "面前兩個一樣嘅按鈕，只可以撳一個，你揀？",
+        "options": [
+          "紅色",
+          "藍色"
+        ]
+      },
+      "zh": {
+        "question": "面前有兩個一樣的按鈕，只能按一個，你選？",
+        "options": [
+          "紅色",
+          "藍色"
+        ]
+      }
+    }
+  },
+  {
+    "id": 1168,
+    "category": "情境題",
+    "type": "binary",
+    "question": "行路見到地磚拼成格仔，你會？",
+    "options": [
+      "刻意避開條界",
+      "照平時咁行"
+    ],
+    "text": {
+      "yue": {
+        "question": "行路見到地磚拼成格仔，你會？",
+        "options": [
+          "刻意避開條界",
+          "照平時咁行"
+        ]
+      },
+      "zh": {
+        "question": "走路遇到格狀地磚，你會？",
+        "options": [
+          "刻意避開格線",
+          "照平常方式走"
+        ]
+      }
+    }
+  },
+  {
+    "id": 1169,
+    "category": "情境題",
+    "type": "binary",
+    "question": "一部空升降機，你會企？",
+    "options": [
+      "角落",
+      "中間"
+    ],
+    "text": {
+      "yue": {
+        "question": "一部空升降機，你會企？",
+        "options": [
+          "角落",
+          "中間"
+        ]
+      },
+      "zh": {
+        "question": "一部空電梯，你會站？",
+        "options": [
+          "角落",
+          "中間"
+        ]
+      }
+    }
+  },
+  {
+    "id": 1170,
+    "category": "情境題",
+    "type": "binary",
+    "question": "去夾公仔，你第一眼睇？",
+    "options": [
+      "最靚嗰隻公仔",
+      "最易夾嗰隻公仔"
+    ],
+    "text": {
+      "yue": {
+        "question": "去夾公仔，你第一眼睇？",
+        "options": [
+          "最靚嗰隻公仔",
+          "最易夾嗰隻公仔"
+        ]
+      },
+      "zh": {
+        "question": "去抓娃娃，你第一眼看？",
+        "options": [
+          "最漂亮的娃娃",
+          "最容易抓到的娃娃"
+        ]
+      }
+    }
+  },
+  {
+    "id": 1171,
+    "category": "情境題",
+    "type": "binary",
+    "question": "一張白紙同一枝筆放喺面前，你會畫？",
+    "options": [
+      "人仔",
+      "幾何圖案"
+    ],
+    "text": {
+      "yue": {
+        "question": "一張白紙同一枝筆放喺面前，你會畫？",
+        "options": [
+          "人仔",
+          "幾何圖案"
+        ]
+      },
+      "zh": {
+        "question": "一張白紙和一支筆放在面前，你會畫？",
+        "options": [
+          "小人",
+          "幾何圖案"
+        ]
+      }
+    }
+  },
+  {
+    "id": 1172,
+    "category": "情境題",
+    "type": "binary",
+    "question": "去到一個空蕩蕩嘅公園，你想？",
+    "options": [
+      "坐鞦韆",
+      "坐長櫈"
+    ],
+    "text": {
+      "yue": {
+        "question": "去到一個空蕩蕩嘅公園，你想？",
+        "options": [
+          "坐鞦韆",
+          "坐長櫈"
+        ]
+      },
+      "zh": {
+        "question": "到了空蕩蕩的公園，你想？",
+        "options": [
+          "盪鞦韆",
+          "坐長椅"
+        ]
+      }
+    }
+  },
+  {
+    "id": 1173,
+    "category": "情境題",
+    "type": "binary",
+    "question": "路上突然落大雨，目的地仲有少少路，你會？",
+    "options": [
+      "跑過去",
+      "搵地方避雨"
+    ],
+    "text": {
+      "yue": {
+        "question": "路上突然落大雨，目的地仲有少少路，你會？",
+        "options": [
+          "跑過去",
+          "搵地方避雨"
+        ]
+      },
+      "zh": {
+        "question": "路上突然下大雨，離目的地還有一小段路，你會？",
+        "options": [
+          "跑過去",
+          "找地方躲雨"
+        ]
+      }
+    }
+  },
+  {
+    "id": 1174,
+    "category": "情境題",
+    "type": "binary",
+    "question": "去沙灘你會先做咩？",
+    "options": [
+      "落水",
+      "喺岸邊坐低"
+    ],
+    "text": {
+      "yue": {
+        "question": "去沙灘你會先做咩？",
+        "options": [
+          "落水",
+          "喺岸邊坐低"
+        ]
+      },
+      "zh": {
+        "question": "去海灘你會先做什麼？",
+        "options": [
+          "下水",
+          "在岸邊坐下"
+        ]
+      }
+    }
+  },
+  {
+    "id": 1175,
+    "category": "生活習慣題",
+    "type": "binary",
+    "question": "落雨你鍾意帶？",
+    "options": [
+      "長遮",
+      "縮骨遮"
+    ],
+    "text": {
+      "yue": {
+        "question": "落雨你鍾意帶？",
+        "options": [
+          "長遮",
+          "縮骨遮"
+        ]
+      },
+      "zh": {
+        "question": "下雨時你喜歡帶？",
+        "options": [
+          "長柄傘",
+          "折疊傘"
+        ]
+      }
+    }
+  },
+  {
+    "id": 1176,
+    "category": "生活習慣題",
+    "type": "binary",
+    "question": "你瞓覺會唔會著襪？",
+    "options": [
+      "會",
+      "唔會"
+    ],
+    "text": {
+      "yue": {
+        "question": "你瞓覺會唔會著襪？",
+        "options": [
+          "會",
+          "唔會"
+        ]
+      },
+      "zh": {
+        "question": "你睡覺會穿襪子嗎？",
+        "options": [
+          "會",
+          "不會"
+        ]
+      }
+    }
+  },
+  {
+    "id": 1177,
+    "category": "生活習慣題",
+    "type": "binary",
+    "question": "牙膏你通常點擠？",
+    "options": [
+      "由尾擠",
+      "喺中間隨手擠"
+    ],
+    "text": {
+      "yue": {
+        "question": "牙膏你通常點擠？",
+        "options": [
+          "由尾擠",
+          "喺中間隨手擠"
+        ]
+      },
+      "zh": {
+        "question": "牙膏你通常怎麼擠？",
+        "options": [
+          "從尾端擠",
+          "從中間隨手擠"
+        ]
+      }
+    }
+  },
+  {
+    "id": 1178,
+    "category": "生活習慣題",
+    "type": "binary",
+    "question": "手機介面你用？",
+    "options": [
+      "深色模式",
+      "淺色模式"
+    ],
+    "text": {
+      "yue": {
+        "question": "手機介面你用？",
+        "options": [
+          "深色模式",
+          "淺色模式"
+        ]
+      },
+      "zh": {
+        "question": "手機介面你用？",
+        "options": [
+          "深色模式",
+          "淺色模式"
+        ]
+      }
+    }
+  },
+  {
+    "id": 1179,
+    "category": "生活習慣題",
+    "type": "binary",
+    "question": "有扶手電梯同升降機，你揀？",
+    "options": [
+      "扶手電梯",
+      "升降機"
+    ],
+    "text": {
+      "yue": {
+        "question": "有扶手電梯同升降機，你揀？",
+        "options": [
+          "扶手電梯",
+          "升降機"
+        ]
+      },
+      "zh": {
+        "question": "有手扶梯和電梯，你選？",
+        "options": [
+          "手扶梯",
+          "電梯"
+        ]
+      }
+    }
+  },
+  {
+    "id": 1180,
+    "category": "生活習慣題",
+    "type": "binary",
+    "question": "買咗新衫，你會？",
+    "options": [
+      "搵機會即刻著",
+      "留到特別日子先著"
+    ],
+    "text": {
+      "yue": {
+        "question": "買咗新衫，你會？",
+        "options": [
+          "搵機會即刻著",
+          "留到特別日子先著"
+        ]
+      },
+      "zh": {
+        "question": "買了新衣服，你會？",
+        "options": [
+          "找機會馬上穿",
+          "留到特別日子再穿"
+        ]
+      }
+    }
+  },
+  {
+    "id": 1181,
+    "category": "生活習慣題",
+    "type": "binary",
+    "question": "夏天瞓覺你會？",
+    "options": [
+      "都要冚張薄被",
+      "熱就完全唔冚被"
+    ],
+    "text": {
+      "yue": {
+        "question": "夏天瞓覺你會？",
+        "options": [
+          "都要冚張薄被",
+          "熱就完全唔冚被"
+        ]
+      },
+      "zh": {
+        "question": "夏天睡覺你會？",
+        "options": [
+          "還是要蓋薄被",
+          "熱就完全不蓋被"
+        ]
+      }
+    }
+  },
+  {
+    "id": 1182,
+    "category": "生活習慣題",
+    "type": "binary",
+    "question": "著鞋嗰陣你習慣？",
+    "options": [
+      "先著左腳",
+      "先著右腳"
+    ],
+    "text": {
+      "yue": {
+        "question": "著鞋嗰陣你習慣？",
+        "options": [
+          "先著左腳",
+          "先著右腳"
+        ]
+      },
+      "zh": {
+        "question": "穿鞋時你習慣？",
+        "options": [
+          "先穿左腳",
+          "先穿右腳"
+        ]
+      }
+    }
+  },
+  {
+    "id": 1183,
+    "category": "食物題",
+    "type": "binary",
+    "question": "可樂你揀邊隻？",
+    "options": [
+      "可口可樂",
+      "百事可樂"
+    ],
+    "text": {
+      "yue": {
+        "question": "可樂你揀邊隻？",
+        "options": [
+          "可口可樂",
+          "百事可樂"
+        ]
+      },
+      "zh": {
+        "question": "可樂你選哪一種？",
+        "options": [
+          "可口可樂",
+          "百事可樂"
+        ]
+      }
+    }
+  },
+  {
+    "id": 1184,
+    "category": "食物題",
+    "type": "binary",
+    "question": "最好食嗰啖你會？",
+    "options": [
+      "留到最後",
+      "一開始就食"
+    ],
+    "text": {
+      "yue": {
+        "question": "最好食嗰啖你會？",
+        "options": [
+          "留到最後",
+          "一開始就食"
+        ]
+      },
+      "zh": {
+        "question": "最好吃的那一口你會？",
+        "options": [
+          "留到最後",
+          "一開始就吃"
+        ]
+      }
+    }
+  },
+  {
+    "id": 1185,
+    "category": "食物題",
+    "type": "binary",
+    "question": "薯條你鍾意？",
+    "options": [
+      "軟腍腍",
+      "脆卜卜"
+    ],
+    "text": {
+      "yue": {
+        "question": "薯條你鍾意？",
+        "options": [
+          "軟腍腍",
+          "脆卜卜"
+        ]
+      },
+      "zh": {
+        "question": "薯條你喜歡？",
+        "options": [
+          "偏軟",
+          "酥脆"
+        ]
+      }
+    }
+  },
+  {
+    "id": 1186,
+    "category": "食物題",
+    "type": "binary",
+    "question": "食薄餅你偏愛？",
+    "options": [
+      "批邊",
+      "中間有餡嗰部分"
+    ],
+    "text": {
+      "yue": {
+        "question": "食薄餅你偏愛？",
+        "options": [
+          "批邊",
+          "中間有餡嗰部分"
+        ]
+      },
+      "zh": {
+        "question": "吃披薩你偏愛？",
+        "options": [
+          "餅皮邊緣",
+          "中間有餡的部分"
+        ]
+      }
+    }
+  },
+  {
+    "id": 1187,
+    "category": "食物題",
+    "type": "binary",
+    "question": "蛋撻你揀？",
+    "options": [
+      "酥皮",
+      "牛油皮"
+    ],
+    "text": {
+      "yue": {
+        "question": "蛋撻你揀？",
+        "options": [
+          "酥皮",
+          "牛油皮"
+        ]
+      },
+      "zh": {
+        "question": "蛋塔你選？",
+        "options": [
+          "酥皮",
+          "奶油塔皮"
+        ]
+      }
+    }
+  },
+  {
+    "id": 1188,
+    "category": "食物題",
+    "type": "binary",
+    "question": "食雪糕你揀？",
+    "options": [
+      "杯裝",
+      "甜筒"
+    ],
+    "text": {
+      "yue": {
+        "question": "食雪糕你揀？",
+        "options": [
+          "杯裝",
+          "甜筒"
+        ]
+      },
+      "zh": {
+        "question": "吃冰淇淋你選？",
+        "options": [
+          "杯裝",
+          "甜筒"
+        ]
+      }
+    }
+  },
+  {
+    "id": 1189,
+    "category": "食物題",
+    "type": "binary",
+    "question": "食西瓜你偏愛？",
+    "options": [
+      "最中間嗰部分",
+      "近瓜皮比較爽脆嗰部分"
+    ],
+    "text": {
+      "yue": {
+        "question": "食西瓜你偏愛？",
+        "options": [
+          "最中間嗰部分",
+          "近瓜皮比較爽脆嗰部分"
+        ]
+      },
+      "zh": {
+        "question": "吃西瓜你偏愛？",
+        "options": [
+          "最中間的部分",
+          "靠瓜皮較爽脆的部分"
+        ]
+      }
+    }
+  },
+  {
+    "id": 1190,
+    "category": "食物題",
+    "type": "binary",
+    "question": "三文治你鍾意切成？",
+    "options": [
+      "三角形",
+      "長方形"
+    ],
+    "text": {
+      "yue": {
+        "question": "三文治你鍾意切成？",
+        "options": [
+          "三角形",
+          "長方形"
+        ]
+      },
+      "zh": {
+        "question": "三明治你喜歡切成？",
+        "options": [
+          "三角形",
+          "長方形"
+        ]
+      }
+    }
+  },
+  {
+    "id": 1191,
+    "category": "食物題",
+    "type": "binary",
+    "question": "食薯片你會先拎？",
+    "options": [
+      "完整大塊嗰啲",
+      "細細塊嗰啲"
+    ],
+    "text": {
+      "yue": {
+        "question": "食薯片你會先拎？",
+        "options": [
+          "完整大塊嗰啲",
+          "細細塊嗰啲"
+        ]
+      },
+      "zh": {
+        "question": "吃洋芋片你會先拿？",
+        "options": [
+          "完整大片的",
+          "小碎片"
+        ]
+      }
+    }
+  },
+  {
+    "id": 1192,
+    "category": "食物題",
+    "type": "binary",
+    "question": "食方包你會？",
+    "options": [
+      "連包皮一齊食",
+      "整走包皮先食"
+    ],
+    "text": {
+      "yue": {
+        "question": "食方包你會？",
+        "options": [
+          "連包皮一齊食",
+          "整走包皮先食"
+        ]
+      },
+      "zh": {
+        "question": "吃吐司你會？",
+        "options": [
+          "連吐司邊一起吃",
+          "去掉吐司邊再吃"
+        ]
+      }
+    }
+  },
+  {
+    "id": 1193,
+    "category": "食物題",
+    "type": "binary",
+    "question": "雞翼你揀？",
+    "options": [
+      "雞中翼",
+      "雞翼槌"
+    ],
+    "text": {
+      "yue": {
+        "question": "雞翼你揀？",
+        "options": [
+          "雞中翼",
+          "雞翼槌"
+        ]
+      },
+      "zh": {
+        "question": "雞翅你選？",
+        "options": [
+          "二節翅",
+          "小棒腿"
+        ]
+      }
+    }
+  },
+  {
+    "id": 1194,
+    "category": "食物題",
+    "type": "binary",
+    "question": "飲珍珠奶茶你會？",
+    "options": [
+      "早啲食晒珍珠",
+      "留返啲珍珠最後食"
+    ],
+    "text": {
+      "yue": {
+        "question": "飲珍珠奶茶你會？",
+        "options": [
+          "早啲食晒珍珠",
+          "留返啲珍珠最後食"
+        ]
+      },
+      "zh": {
+        "question": "喝珍珠奶茶時你會？",
+        "options": [
+          "先把珍珠吃完",
+          "留些珍珠最後吃"
+        ]
+      }
+    }
+  },
+  {
+    "id": 1195,
+    "category": "食物題",
+    "type": "binary",
+    "question": "食粟米你習慣？",
+    "options": [
+      "逐行咬",
+      "隨心咬"
+    ],
+    "text": {
+      "yue": {
+        "question": "食粟米你習慣？",
+        "options": [
+          "逐行咬",
+          "隨心咬"
+        ]
+      },
+      "zh": {
+        "question": "吃玉米你習慣？",
+        "options": [
+          "一排一排咬",
+          "隨心咬"
+        ]
+      }
+    }
   }
 ];
 
